@@ -1,0 +1,28 @@
+# Configuration file for Financial Transactions Summary Tool
+
+# Data paths
+data:
+  raw_data_path: "data/raw/financial_transactions.csv"
+  processed_data_path: "data/processed/"
+
+# Output paths
+output:
+  reports_path: "outputs/reports/"
+  figures_path: "outputs/figures/"
+
+# Analysis settings
+analysis:
+  date_format: "%Y-%m-%d"
+  default_currency: "USD"
+
+# Visualization settings
+visualization:
+  figure_size: [12, 6]
+  color_scheme: "viridis"
+  save_format: "png"
+  dpi: 300
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
